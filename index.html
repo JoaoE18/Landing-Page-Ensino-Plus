@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style/style.css">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Ensino Plus</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-regular fa-lightbulb" id="nav_logo"> ensino plus </i>
+
+            <ul id="nav_list">
+                <li class="nav-item">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Planos de Ensino</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                <a href="index1.php">Acessar</a>
+            </button>
+    
+                <button id="mobile_btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+        </nav>
+        <div id="mobile_menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                    <a href="#home">Início</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#menu">Planos de Ensino</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+            <button class="btn-default">
+                <a href="acesso.php">Cadastrar-se</a>
+            </button>
+
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="home">
+            <div class="shade"></div>
+            <div id="cta">
+                <h1 class="title">
+                    A sabedoria está ao seu 
+                    <span>lado</span>
+                </h1>
+
+                <p class="description">
+                    Seja bem-vindo ao Ensino Plus, onde a educação se encontra com a inovação. Nossa plataforma foi projetada para oferecer uma experiência de aprendizado envolvente e adaptável a cada aluno.
+                </p>
+
+                <div id="cta_buttons">
+                    <a href="#menu" class="btn-default">
+                        Planos de Ensino
+                    </a>
+
+                    <a href="tel:+5565998901765">
+                        <button class="btn-default">
+                            <i class="fa-solid fa-phone">
+                                (65) 99890-1765
+                            </i>
+                        </button>
+                    </a>
+                </div>
+
+                <div class="social-media-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+            <div id="banner">
+                <img src="images/mulher-asiatica-sorridente-com-e-removebg.png" alt="">
+            </div>
+        </section>
+
+        <section id="menu">
+            <h2 class="section-title">Planos de Ensino</h2>
+            <h3 class="section-subtile">Nossos planos de ensino</h3>
+
+
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="images/aluno.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Ensino Infantil
+                    </h3>
+
+                    <span class="dish-rate">
+                        Nosso plano para o Ensino Infantil é projetado para estimular a curiosidade natural das crianças e promover um ambiente de aprendizado divertido e acolhedor. Com uma variedade de atividades interativas, jogos educativos e histórias envolventes, ajudamos os pequenos a desenvolver habilidades fundamentais, como linguagem, matemática básica e habilidades sociais.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$20,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="images/aluno2.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Ensino Fundamental I
+                    </h3>
+
+                    <span class="dish-rate">
+                        No Ensino Fundamental I, nossos planos de ensino focam na consolidação do conhecimento básico e na construção de uma base sólida para aprendizados futuros. Com atividades práticas, vídeos educativos e exercícios interativos, ajudamos os alunos a dominar habilidades essenciais em áreas como leitura, escrita, matemática e ciências, ao mesmo tempo em que incentivamos a criatividade e a autonomia.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$20,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="images/aluno3.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Ensino Fundamental II
+                    </h3>
+
+                    <span class="dish-rate">
+                        À medida que os alunos avançam para o Ensino Fundamental II, nosso plano de ensino expande-se para explorar tópicos mais complexos e promover um pensamento crítico e analítico. Com recursos educativos dinâmicos, projetos de pesquisa e atividades práticas, incentivamos os alunos a explorar novas áreas de interesse, aprofundar seu entendimento e desenvolver habilidades de resolução de problemas.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$20,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="images/aluno4.png" class="dish-image" alt="">
+
+                    <h3 class="dish-title">
+                        Ensino Médio
+                    </h3>
+
+                    <span class="dish-rate">
+                        No Ensino Médio, nosso plano de ensino concentra-se na preparação abrangente dos alunos para os desafios do ensino superior e para o mundo além da sala de aula. Com currículos rigorosos, preparação para exames, orientação vocacional e oportunidades de estágio, preparamos os alunos não apenas para terem sucesso acadêmico, mas também para se tornarem cidadãos responsáveis e bem-sucedidos em suas carreiras futuras.
+                    </span>
+
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span>(500+)</span>
+                    </div>
+
+                    <div class="dish-price">
+                        <h4>R$20,00</h4>
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials">
+            <img src="images/undraw_personalization_re_grty.svg" id="testimonials_chef" alt="">
+
+            <div id="testimonials-content">
+                <h2 class="section-title">
+                    Depoimentos
+                </h2>
+                <h3 class="section-subtitle">
+                    O que os clientes falam sobre nós
+                </h3>
+
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="images/avatar.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Fulana da Silva
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Lorem ipsum dolor sit"
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feedback">
+                        <img src="images/avatar.png" class="feedback-avatar" alt="">
+
+                        <div class="feedback-content">
+                            <p>
+                                Fulana da Silva
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                "Lorem ipsum dolor sit"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-default">
+                    Ver mais avaliações
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="images/wave3.svg" alt="">
+
+        <div id="footer_items">
+            <span id="copyright">
+                &copy 2024 João Elias
+            </span>
+
+            <div class="social-media-buttons">
+                <a href="">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+</body>
+</html>
